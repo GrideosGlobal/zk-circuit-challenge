@@ -1,0 +1,9 @@
+node_modules/
+build/
+target/
+*.ptau
+*.zkey
+*.wasm
+*.r1cs
+*.sym
+.env
